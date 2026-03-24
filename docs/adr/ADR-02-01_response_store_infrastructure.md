@@ -1,8 +1,8 @@
-# RFC-02-01 — ResponseStore: DB Schema, Engine Factory & Cache
+# ADR-02-01 — ResponseStore: DB Schema, Engine Factory & Cache
 > **Status:** Draft — open for community review
-> **Part of:** RFC-02 (ResponseStore: Conversation Memory)
-> **Previous:** [RFC-02-00 — Storage Model & Rehydration](RFC-02-00_response_store_model.md)
-> **Next:** [RFC-03-00 — Protocol Translation: Problem & Request Orchestration](RFC-03-00_protocol_translation_problem_and_lmengine.md)
+> **Part of:** ADR-02 (ResponseStore: Conversation Memory)
+> **Previous:** [ADR-02-00 — Storage Model & Rehydration](ADR-02-00_response_store_model.md)
+> **Next:** [ADR-03-00 — Protocol Translation: Problem & Request Orchestration](ADR-03-00_protocol_translation_problem_and_lmengine.md)
 
 ---
 

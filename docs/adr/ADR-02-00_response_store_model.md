@@ -1,8 +1,8 @@
-# RFC-02-00 — ResponseStore: Storage Model & Rehydration
+# ADR-02-00 — ResponseStore: Storage Model & Rehydration
 > **Status:** Draft — open for community review
-> **Part of:** RFC-02 (ResponseStore: Conversation Memory)
-> **Previous:** [RFC-01 — Project Structure](RFC-01_project_structure.md)
-> **Next:** [RFC-02-01 — DB Schema, Engine Factory & Cache](RFC-02-01_response_store_infrastructure.md)
+> **Part of:** ADR-02 (ResponseStore: Conversation Memory)
+> **Previous:** [ADR-01 — Project Core](ADR-01_project_core.md)
+> **Next:** [ADR-02-01 — DB Schema, Engine Factory & Cache](ADR-02-01_response_store_infrastructure.md)
 
 ---
 

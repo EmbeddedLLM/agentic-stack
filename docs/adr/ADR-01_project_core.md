@@ -1,12 +1,12 @@
-# RFC-01 — Project Core
+# ADR-01 — Project Core
 > **Status:** Draft — open for community review
-> **Next:** [RFC-02-00 — ResponseStore: Storage Model & Rehydration](RFC-02-00_response_store_model.md)
+> **Next:** [ADR-02-00 — ResponseStore: Storage Model & Rehydration](ADR-02-00_response_store_model.md)
 
 ---
 
 ## 1. Overview
 
-This RFC describes the foundational architecture of **agentic-stack**: an open-source gateway that adapts a stateless LLM inference backend into a stateful, tool-capable Responses API endpoint.
+This ADR describes the foundational architecture of **agentic-stack**: an open-source gateway that adapts a stateless LLM inference backend into a stateful, tool-capable Responses API endpoint.
 
 The core challenges the system would need to address are:
 
@@ -27,7 +27,7 @@ We propose a six-layer package structure, a single-table response store, and a t
 - Maintain an acyclic dependency graph between layers.
 - Make it straightforward to swap out individual subsystems (store backend, HTTP framework, tool runtimes) without rewriting unrelated code.
 
-**Non-Goals (for this RFC):**
+**Non-Goals (for this ADR):**
 
 - Specifying concrete class names, file paths, or framework choices. Those details belong in implementation PRs.
 - Prescribing a plugin architecture. That may be appropriate in a later phase but is out of scope for the MVP.
